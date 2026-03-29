@@ -58,9 +58,3 @@ It provides meaningful insights into sales performance, customer behavior, and p
 
 ---
 
-
----
-
-## ⭐ Support
-
-If you found this helpful, please ⭐ star this repository!
