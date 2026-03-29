@@ -40,11 +40,6 @@ It provides meaningful insights into sales performance, customer behavior, and p
 
 ---
 
-## 🖼️ Dashboard Preview
-
-![Dashboard](dashboard.png)
-
----
 
 ## 📂 Project Files
 
@@ -63,9 +58,6 @@ It provides meaningful insights into sales performance, customer behavior, and p
 
 ---
 
-## 🤝 Connect with Me
-
-If you like this project, feel free to connect with me on LinkedIn and give feedback!
 
 ---
 
